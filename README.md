@@ -22,6 +22,9 @@ A passionate Software Engineer <img src="https://media.giphy.com/media/WUlplcMpO
 - :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Sepehr-blue?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/sepehrbehmaneshfard)
 
 ---
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Sep26&theme=0)](https://git-wrapped.com/profiles/Sep26)
+
+---
 
 ### :hammer_and_wrench: Languages and Tools :
 <div>
